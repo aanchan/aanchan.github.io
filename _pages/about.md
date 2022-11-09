@@ -2,24 +2,19 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: <a href='#'>Speech Recognition. Natural Language Processing. Machine Learning.</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  address: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
-news: true  # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+news: false  # includes a list of news items
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Dr. Aanchan Mohan is an Assistant Teaching Professor at the Khoury College of Computer Sciences in Vancouver. Dr. Mohan’s areas of interest are machine learning, natural language processing, and speech recognition.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+In his most recent industry role Dr. Mohan was a lead data scientist at Global Relay–a provider of compliant electronic communications archiving, messaging, supervision, information governance, and eDiscovery. Until 2021, Dr. Mohan was the director of technology at Synaptitude Brain Health, where he assembled and managed a team to build a product that delivered brain health assessment and coaching. Dr. Mohan has held various research scientist roles at Mio Global, Malaspina Labs, and Nuance–all based in Canada. In 2015, he received his doctorate (PhD) from McGill University in Montreal, Canada where he focused on multi-lingual speech recognition and transfer learning. Dr. Mohan has been an active meetup organizer in data science and machine learning in Vancouver and Montreal.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
