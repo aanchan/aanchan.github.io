@@ -1,80 +1,34 @@
 ---
 layout: page
-title: project 1
-description: a project with a background image
-img: assets/img/12.jpg
-importance: 1
-category: work
+title: Voice Collector
+description: A data collection platform for atypical speech patterns
+img: assets/img/voice.jpg
+importance: 2
+category: speech
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+**The need**
+---
+Today's speech recognition and voice conversion models are data hungry. There are very few publicly available datasets for those with atypical individual speech patterns. While noticing the lack of data, we did also notice a lack of tools with simple user interfaces that this user population typically needs. So we decided to build a tool that meets all of these requirements.
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+Inspired by projects such as [Mozilla Common Voice](https://commonvoice.mozilla.org/en) and [Uncommon Voice](https://merriekay.com/uncommonvoice) our group realized a need for a recording tool that has a very simple user interface that is not overwhelming for target user population. Our design has been inspired by a not-much-talked-about tool called [ChitChat](https://leader.pubs.asha.org/doi/10.1044/leader.NIB4.24072019.16). Our prompts have been carefully designed by a speech and language pathologist for appropriate phonetic coverage, along with prompts like numbers, phrases of daily activity and descriptions of images. These assets and prompts are meant to be highly configurable in a text file. 
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+**The Tech**
+---
+The tool has a Python backend with Flask, along with a front-end written using MaterialUI and ReactJS. Each recording session is given a unique identification and each audio file has some metadata attached to it. The metadata for each audio recording is meant to be stored in a relational database.  The audio file itself is stored in a blob store in the wav format stored at a 16KHz sampling rate. The entire recording tool is meant to be deployable using Docker. Additional features include audio validation in terms of format checks and silence and volume checks and so on. The project is meant to be released open source on the Apache 2 license.
 
+**On Github**
+---
+Find us [here](https://github.com/SlangLab-NU/VoiceCollector/tree/dev) on Github 
+
+**A screenshot**
+---
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+       {% include figure.html path="assets/img/voice-collector.png" title="Screenshot of VoiceCollector" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
+    Screenshot of the VoiceCollector platform
 </div>
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, *bled* for your project, and then... you reveal its glory in the next row of images.
-
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-```html
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-```
-{% endraw %}

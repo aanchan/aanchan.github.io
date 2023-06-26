@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Ongoing research projects
 nav: true
 nav_order: 2
-display_categories: [work, fun]
+display_categories: [speech]
 horizontal: false
 ---
 
@@ -56,3 +56,20 @@ horizontal: false
   {%- endif -%}
 {%- endif -%}
 </div>
+
+***Collaborators***
+---
+I have the fortune of working with some incredibly talented people. This is a working list!
+- [Dr. Vinayak Abrol](https://sites.google.com/view/vinayakabrol/home)
+- [Katelyn Eng](https://www.linkedin.com/in/katelyn-eng-606a5965/)
+- [Ian Yip](https://www.linkedin.com/in/ian-yip-27bb19b9/)
+- [Monideep Chakraborti](https://www.linkedin.com/in/monideepc/)
+- [Sashankh Addanki](https://www.linkedin.com/in/sashankh-rao-addanki/)
+- [Jordan Lewis](https://www.linkedin.com/in/jordan-lewis-492798228/)
+- [Ziwei (Alex) Wang](https://www.linkedin.com/in/alexziweiwang/)
+- [Jean Paul Mactal](https://www.linkedin.com/in/jean-paul-mactal-cpa-ca-mst-us-cpa-wa-758619b/)
+- [Guoao Wei](https://www.linkedin.com/in/guoao-wei-85b8741b2/)
+- [Yuhan Yue](https://www.linkedin.com/in/yuhan-yue-b619431b6/)
+- [Jieyu Bu](https://www.linkedin.com/in/mia-jieyu-bu-27050225a/)
+- Peter Liu
+- Phong Tran
