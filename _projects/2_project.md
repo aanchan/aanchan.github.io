@@ -34,7 +34,7 @@ Our goal is to build robust speech recognizers that can **accurately transcribe 
     Foundation models for speech recognition and voice conversion
 </div>
 
-Towards this end we are focusing on some of the latest deep learning based speech recognition model and voice conversion models. We seek to leverage representations learned with semi-supervised learning to transfer knowledge to the domain of speech recognition and voice conversion.
+Towards this end we are focusing on some of the latest deep learning based speech recognition and voice conversion models. We seek to leverage representations learned with semi-supervised learning to transfer knowledge to the domain of speech recognition and voice conversion.
 
 Our work on this project is funded by Google Research through the [Research Scholar Program](https://research.google/outreach/research-scholar-program/recipients/), the [Office of the Provost at Northeastern University](https://provost.northeastern.edu/), and by [Happy Prime Inc](https://www.happyprime.io) with support from [Innovate BC's Innovator Skills Initiative Grant](https://www.innovatebc.ca/programs/isi/).
 
