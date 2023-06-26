@@ -57,7 +57,7 @@ horizontal: false
 {%- endif -%}
 </div>
 
-***Collaborators***
+**Collaborators**
 ---
 I have the fortune of working with some incredibly talented people. This is a working list!
 - [Dr. Vinayak Abrol](https://sites.google.com/view/vinayakabrol/home)

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: inclusive speech processing
+title: Inclusive speech processing
 description: Machine perception for atypical speech patterns
 img: assets/img/atypical-asr.jpg
 importance: 1
