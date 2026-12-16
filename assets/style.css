@@ -52,3 +52,9 @@ figure{margin:20px 0}
 figure img{max-width:100%}
 figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{order:-1;width:140px;height:140px}.cards,.build{grid-template-columns:1fr}dl.cv{grid-template-columns:1fr;gap:0}dl.cv dd{margin-bottom:12px}nav a{margin-left:14px}}
+.nu{margin:40px 0 0;padding-top:20px;border-top:4px solid var(--ink)}
+.nu .tag{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.nu h2{border:0;margin:6px 0 10px;padding:0;font-size:26px}
+.nu .cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:16px 0}
+.nu .cols>div{border-top:1px solid var(--line);padding-top:10px;font-size:16px}
+@media(max-width:700px){.nu .cols{grid-template-columns:1fr}}
